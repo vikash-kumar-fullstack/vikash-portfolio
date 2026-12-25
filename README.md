@@ -1,36 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Vikash Kumar — Developer Portfolio
 
-## Getting Started
+Personal portfolio built with Next.js and React to present my software engineering experience, selected projects and contact information.
 
-First, run the development server:
+**Live portfolio:** https://vikash-kumar-fullstack.vercel.app  
+**GitHub:** https://github.com/vikash-kumar-fullstack  
+**LinkedIn:** https://www.linkedin.com/in/vikash-kumar-fullstack/
+
+## Highlights
+
+- Responsive homepage introducing my full-stack development focus
+- Project gallery with technology filters and featured project presentation
+- Contact page
+- Resume download link
+- Motion effects and animated text
+
+## Selected projects
+
+### Smart Healthcare Access System
+A healthcare access platform documented with appointment booking, QR check-ins, real-time queue tracking and multi-role workflows.
+
+- Live: https://smart-healthcare-access-system.vercel.app
+- Source: https://github.com/vikash-kumar-fullstack/smart-healthcare-access-system
+
+### DesiDealz
+A product marketplace application with product listings, authentication, reviews, cart routes and payment integration.
+
+- Live: https://desidealz.onrender.com/product
+- Source: https://github.com/vikash-kumar-fullstack/desiDealz
+
+### RoadxBot
+WhatsApp automation and CRM integration project.
+
+- Source: https://github.com/vikash-kumar-fullstack/roadaxe-chatbot
+
+## Technology
+
+- Next.js 16 and React 19
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- React Simple Typewriter
+- React CountUp
+
+See `package.json` for the current dependency list.
+
+## Run locally
 
 ```bash
+git clone https://github.com/vikash-kumar-fullstack/vikash-portfolio.git
+cd vikash-portfolio
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build and lint
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run lint
+npm run build
+```
 
-## Learn More
+## Before publishing changes
 
-To learn more about Next.js, take a look at the following resources:
+- Confirm that the resume file in `public/resume.pdf` is the latest approved version.
+- Verify all project demo links and screenshots.
+- Check the portfolio on mobile and desktop.
+- Run lint and production build.
+- Ensure no private keys, tokens or personal data are committed.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## About
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+I'm a B.Tech Computer Science and Engineering student at NIT Mizoram (expected graduation: July 2027), interested in full-stack development, backend engineering and building practical software systems.
